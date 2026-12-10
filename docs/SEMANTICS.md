@@ -1,0 +1,15 @@
+# Semantic contract
+
+Given ordered Boolean variables V, premises P, and target Q, the model universe contains all 2^|V| assignments. The full candidate class is the set satisfying every premise. The solver examines a canonical prefix, least-significant bit first in declaration order. Coverage is explicit.
+
+Positive and negative witnesses certify existence, never physical actuality. With complete coverage: positive only -> NECESSARY; negative only -> REFUTED; both -> CONTINGENT; neither -> INCONSISTENT_SETUP. With incomplete coverage only both witnesses can settle contingency; otherwise UNRESOLVED (separate possible/negationPossible fields preserve witnessed facts). This is nonvacuous semantic entailment, not explosion. Model validity is conditional on laws and source interpretation.
+
+Observer O's retained hypothetical records define a fiber C_O by filtering candidates through its declared report functions. Empty fiber with a consistent fully enumerated setup is OUT_OF_MODEL, not falsehood. Target identification on a nonempty fiber is exactly target constancy. A global verdict and an observer verdict have different scopes. A view alone does not give a report; records of other observers do not leak into the fiber.
+
+For Boolean target, unresolved pair count D=Y*N for counts of true and false target worlds. A legal hypothetical Boolean probe divides each target class into two outcomes. Its split count is Y0*N1+Y1*N0. For either attained answer all split pairs disappear, so D_after<=D_before-split. Scores on incomplete coverage refer only to examined prefix, not the whole domain. No declared separator does not establish universal unknowability.
+
+For full nonempty setup implying Q, all subsets of premises are satisfiable. A subset S is sufficient iff no world satisfying S falsifies Q; it is inclusion-minimal iff every one-premise deletion has a negative witness. Necessity follows by monotonicity; sufficiency follows because a proper sufficient subset would be contained in a sufficient one-element deletion. The checker enumerates bounded masks; complete core enumeration requires all masks, partial results remain valid minimal cores with witnesses. These are logical premise cores, not causal necessity or unique explanations.
+
+The JSON certificate contains the elaborated scenario, budget/coverage, both global and observer witnesses, scores, cores and status. The file wrapper binds exact source bytes with SHA-256. Verification reparses and reruns the declared bounded analysis using a separate postfix truth-table evaluator and independent bit decoding; aggregation and parser are shared trusted code. It is finite replay, not a proof assistant or independent formal proof of compiler correctness. It rejects missing or changed certificate fields. Hash is integrity binding, not an authenticated external signature.
+
+Actual experiment, modeled intervention, observation, frame transformation, idealization and limit are distinct future typed operations. No physical theory is built into v0.1. Unsupported theory means unsupported, not refuted.

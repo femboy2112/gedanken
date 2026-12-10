@@ -1,0 +1,13 @@
+# Roadmap: purity before power
+
+0. Bootstrap: small finite Boolean front end, explicit worlds/observers/records, bounded exhaustive model checking, minimal cores, witnesses, verifiable certificates, offline tests. No runtime dependencies besides Node.
+1. Generalize syntax to finite enumerated sorts, typed functions, quantifiers with explicit domains, proof-rule/obligation IR and deterministic certificate schema. Keep parser/elaboration, evaluator and checker distinct; introduce an independently implemented checker with hostile fixtures. Measure costs and source schema compatibility.
+2. Typed event/history/action/observation effects; distinguish frame changes, physical interventions, hypothetical reports, source calibration and actual receipt provenance. Admit model families, not just assignments. Represent unresolved modules without fabricating truth.
+3. Explicit domain modules, starting with exact special relativity and finite quantum examples; then arithmetic source readers. Einstein train: event coordinate time versus actual reception. Headlights: no massive rest frame at light speed; lawful limit is a separate experiment. Type units, access, laws and limits. Domain modules must carry proofs/approximations, not merely plausible narratives.
+4. Higher-order experiments: weaken, repair, compare, transport, idealize, limit, distill; causal vs observational equivalence, minimal premise cores, countermodels and legal probe synthesis. Add proof assistant/solver certificate adapters only with verified semantics.
+5. Optional categorical export: Gedanken scenario/derivation -> explicit typed category-theoretic construction -> YEAN checked proof obligations. This is a future collaboration boundary, not a runtime dependency, imported proof calculus, or assumption of equivalence. The categorical translation requires a soundness theorem and verified mark preservation.
+6. Untrusted natural-language elaborator (optional): preserve ambiguity, emit candidate typed scenarios and never promote unverified output.
+
+The pure mission is thought-experiment construction and distillation. Do not add machine-code generation, chemistry, algebra packages, orchestration, shell rewriting, automatic AI execution or unrelated features. Borrow architectural patterns only.
+
+Implementation choice for bootstrap: dependency-free JavaScript on Node 20+ because the SUCC prototype was exact V8/BigInt and this gives a fast runnable offline vertical slice. This is not a permanent language decision. If a later Rust or proof-kernel implementation is selected, preserve certificates and semantics across independent implementations. No license, publication or distribution decision is made here.

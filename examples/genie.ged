@@ -1,0 +1,16 @@
+// Unknown source dictionary, not an actual sensor.
+experiment Genie {
+  theory finite_bool_v1;
+  world x: Bool;
+  world flipped: Bool;
+  observer Self;
+  observer Calibrated;
+  view Self.signal: x == flipped;
+  record Self.signal = true;
+  probe Self.reference: flipped;
+  view Calibrated.signal: x == flipped;
+  view Calibrated.reference: flipped;
+  record Calibrated.signal = true;
+  record Calibrated.reference = false;
+  ask SourceValue: x;
+}

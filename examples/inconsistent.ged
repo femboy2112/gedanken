@@ -1,0 +1,7 @@
+experiment Contradiction {
+  theory finite_bool_v1;
+  world a: Bool;
+  assume On: a;
+  assume Off: !a;
+  ask Arbitrary: true;
+}

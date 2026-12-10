@@ -1,0 +1,13 @@
+experiment SeparateObservers {
+  theory finite_bool_v1;
+  world x: Bool;
+  world y: Bool;
+  observer Alice;
+  observer Bob;
+  view Alice.signal: x;
+  view Bob.signal: y;
+  record Alice.signal = true;
+  record Bob.signal = false;
+  probe Alice.candidate: y;
+  ask Both: x && y;
+}

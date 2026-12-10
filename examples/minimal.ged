@@ -1,0 +1,11 @@
+// Two incomparable minimal sufficient premise sets.
+experiment Minimal {
+  theory finite_bool_v1;
+  world a: Bool;
+  world b: Bool;
+  world c: Bool;
+  assume A: a;
+  assume B: b;
+  assume C: c;
+  ask Goal: (a || b) && c;
+}
