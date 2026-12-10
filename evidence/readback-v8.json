@@ -1,0 +1,203 @@
+{
+  "source_commit": "ea71749a6eb2db941444e7a7bd4608c8dacb32df",
+  "kernel_blob": "d52cddfde8b346db62767a3b170c0343a57558fc",
+  "test_blob": "9c0f65295319b9b0edafb914a86723d8f2f09d9f",
+  "replayed": {
+    "scope": "Executed kernel and test function in V8; not an end-to-end Node CLI, package install or CI run.",
+    "counts": {
+      "necessary": 1,
+      "minimal_cores": 1,
+      "deletion_witnesses": 1,
+      "verify_receipt": 1,
+      "reject_changed_verdict": 1,
+      "reject_omitted_core": 1,
+      "reject_forged_coverage": 1,
+      "reject_changed_source_semantics": 1,
+      "partial_cores": 1,
+      "inconsistent": 1,
+      "refuted": 1,
+      "contingent": 1,
+      "no_vacuity": 1,
+      "empty_core": 1,
+      "incomplete_not_necessary": 1,
+      "incomplete_not_absence": 1,
+      "zero_budget": 1,
+      "partial_contingency_witness": 1,
+      "observer_isolation": 1,
+      "probe_split": 1,
+      "record_is_hypothetical": 1,
+      "unrecorded_view_not_access": 1,
+      "out_of_model": 1,
+      "partial_record_not_out_of_model": 1,
+      "global_record_separate": 1,
+      "no_probe_gap": 1,
+      "unknown_var_even_dead_branch": 1,
+      "unknown_observer": 1,
+      "record_without_view": 1,
+      "duplicate_var": 1,
+      "duplicate_port": 1,
+      "duplicate_record": 1,
+      "bad_type": 1,
+      "invalid_record_type": 1,
+      "unknown_module": 1,
+      "syntax": 1,
+      "trailing": 1,
+      "missing_ask": 1,
+      "two_queries": 1,
+      "budget": 1,
+      "depth": 1,
+      "right_assoc_implication": 1,
+      "precedence": 1,
+      "comment": 1,
+      "exhaustive_target_oracle": 2048,
+      "probe_score_oracle": 6144,
+      "reference_replay": 2048
+    },
+    "total": 10284
+  },
+  "genie_corrected_convention": {
+    "global": {
+      "status": "CONTINGENT",
+      "complete": true,
+      "candidates": 4,
+      "positive": {
+        "x": true,
+        "flipped": false
+      },
+      "negative": {
+        "x": false,
+        "flipped": false
+      },
+      "possible": "WITNESSED",
+      "negationPossible": "WITNESSED"
+    },
+    "observers": [
+      {
+        "observer": "Self",
+        "records": [
+          {
+            "observer": "Self",
+            "name": "signal",
+            "value": true,
+            "status": "hypothetical"
+          }
+        ],
+        "local": {
+          "status": "CONTINGENT",
+          "complete": true,
+          "candidates": 2,
+          "positive": {
+            "x": true,
+            "flipped": false
+          },
+          "negative": {
+            "x": false,
+            "flipped": true
+          },
+          "possible": "WITNESSED",
+          "negationPossible": "WITNESSED"
+        },
+        "disagreeingPairs": 1,
+        "probeStatus": "SEPARATOR_IN_DECLARED_BANK",
+        "probes": [
+          {
+            "name": "reference",
+            "splitPairs": 1,
+            "outcomes": {
+              "false": 1,
+              "true": 1
+            },
+            "scope": "EXACT_CATALOGUE"
+          }
+        ]
+      },
+      {
+        "observer": "Calibrated",
+        "records": [
+          {
+            "observer": "Calibrated",
+            "name": "signal",
+            "value": true,
+            "status": "hypothetical"
+          },
+          {
+            "observer": "Calibrated",
+            "name": "reference",
+            "value": false,
+            "status": "hypothetical"
+          }
+        ],
+        "local": {
+          "status": "NECESSARY",
+          "complete": true,
+          "candidates": 1,
+          "positive": {
+            "x": true,
+            "flipped": false
+          },
+          "negative": null,
+          "possible": "WITNESSED",
+          "negationPossible": "EXCLUDED"
+        },
+        "disagreeingPairs": 0,
+        "probeStatus": "TARGET_IDENTIFIED",
+        "probes": []
+      }
+    ]
+  },
+  "minimal": {
+    "status": "COMPLETE",
+    "examined": 8,
+    "total": 8,
+    "items": [
+      {
+        "premises": [
+          "A",
+          "C"
+        ],
+        "deletions": [
+          {
+            "removed": "A",
+            "witness": {
+              "a": false,
+              "b": false,
+              "c": true
+            }
+          },
+          {
+            "removed": "C",
+            "witness": {
+              "a": true,
+              "b": false,
+              "c": false
+            }
+          }
+        ]
+      },
+      {
+        "premises": [
+          "B",
+          "C"
+        ],
+        "deletions": [
+          {
+            "removed": "B",
+            "witness": {
+              "a": false,
+              "b": false,
+              "c": true
+            }
+          },
+          {
+            "removed": "C",
+            "witness": {
+              "a": false,
+              "b": true,
+              "c": false
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

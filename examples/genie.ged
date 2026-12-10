@@ -5,10 +5,10 @@ experiment Genie {
   world flipped: Bool;
   observer Self;
   observer Calibrated;
-  view Self.signal: x == flipped;
+  view Self.signal: x == !flipped;
   record Self.signal = true;
   probe Self.reference: flipped;
-  view Calibrated.signal: x == flipped;
+  view Calibrated.signal: x == !flipped;
   view Calibrated.reference: flipped;
   record Calibrated.signal = true;
   record Calibrated.reference = false;
