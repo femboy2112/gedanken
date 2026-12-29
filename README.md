@@ -21,3 +21,5 @@ From a checkout, no runtime packages or network required:
 The CLI's JSON output is a scoped certificate, not a real-world observation. Unsupported theories, malformed expressions and budget exhaustion remain distinct. See docs/LANGUAGE.md, docs/SEMANTICS.md and docs/ROADMAP.md.
 
 No license has been selected by the maintainer. No private dependency or runtime integration is assumed.
+
+For a calibration of probe design, see [Experiment design](docs/EXPERIMENT_DESIGN.md) and run `node bin/gedanken.mjs check examples/probe_design.ged`.
