@@ -1,0 +1,37 @@
+// Equal pair-splitting scores need not buy equal goal identification.
+// Every record is hypothetical: no actual observation is performed.
+experiment ProbeDesign {
+  theory finite_bool_v1;
+  world a: Bool;
+  world b: Bool;
+  world c: Bool;
+  observer Initial;
+  probe Initial.balance: a == b;
+  probe Initial.reveal: a && b;
+  probe Initial.reference: b;
+
+  observer BalancedTrue;
+  view BalancedTrue.signal: a == b;
+  record BalancedTrue.signal = true;
+  probe BalancedTrue.reference: b;
+
+  observer BalancedFalse;
+  view BalancedFalse.signal: a == b;
+  record BalancedFalse.signal = false;
+
+  observer RevealedTrue;
+  view RevealedTrue.signal: a && b;
+  record RevealedTrue.signal = true;
+
+  observer RevealedFalse;
+  view RevealedFalse.signal: a && b;
+  record RevealedFalse.signal = false;
+
+  observer Calibrated;
+  view Calibrated.signal: a == b;
+  view Calibrated.reference: b;
+  record Calibrated.signal = true;
+  record Calibrated.reference = true;
+
+  ask Goal: a;
+}
