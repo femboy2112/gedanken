@@ -11,7 +11,7 @@
     "gedanken": "bin/gedanken.mjs"
   },
   "scripts": {
-    "test": "node tests/kernel.test.mjs && node tests/cli.test.mjs && node tests/probe-design.test.mjs",
+    "test": "node tests/kernel.test.mjs && node tests/cli.test.mjs && node tests/probe-design.test.mjs && node tests/priced-probe-design.test.mjs",
     "demo": "node bin/gedanken.mjs distill examples/minimal.ged"
   }
 }

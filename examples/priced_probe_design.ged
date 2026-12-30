@@ -1,0 +1,11 @@
+// Two possible hypothetical branches need different confirming tests.
+experiment PricedProbeDesign {
+  theory finite_bool_v1;
+  world alarm: Bool;
+  world branch: Bool;
+  observer Planner;
+  probe Planner.branchChoice: branch;
+  probe Planner.lowerBranchAlarm: !branch && alarm;
+  probe Planner.upperBranchAlarm: branch && alarm;
+  ask Goal: alarm;
+}
